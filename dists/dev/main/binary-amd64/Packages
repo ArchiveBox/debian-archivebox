@@ -1,15 +1,15 @@
 Package: archivebox
-Version: 0.9.74~rc60
+Version: 0.9.77
 Architecture: all
 Maintainer: ArchiveBox <debian@archivebox.io>
 Installed-Size: 8
 Depends: ca-certificates, curl
 Recommends: git, wget
-Filename: pool/main/a/archivebox/archivebox_0.9.74~rc60_all.deb
-Size: 4212
-MD5sum: 864b7e7d911ad504306a539d7cb6b9e8
-SHA1: 9058584e42b101af2a995dd95a637e0f9d75e159
-SHA256: d5dc8d8cb3434d6d44e94461e3c6942c25710d6d212c7a6d9fcef1d6b09c9a2b
+Filename: pool/main/a/archivebox/archivebox_0.9.77_all.deb
+Size: 4202
+MD5sum: efd5a8ef52f575d58ea8781b1a13838e
+SHA1: b832e1085bd59e6689c7f61fc2253f08bf1ff019
+SHA256: 548737cf924467e0b281d5596d8a6d459f3d18c77f7857ca83c1ca832391bee8
 Section: web
 Priority: optional
 Homepage: https://archivebox.io
