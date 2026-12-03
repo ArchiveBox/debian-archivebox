@@ -19,6 +19,10 @@ jobs:
     runs-on: ubuntu-26.04
 
     steps:
+      - name: Set up Node.js 26
+        uses: actions/setup-node@v5
+        with:
+          node-version: '26'
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 0
@@ -173,10 +177,6 @@ jobs:
           name: archivebox-${{ env.ARCHIVEBOX_DEB_VERSION }}.deb
           path: dist/*.deb
 
-      - uses: actions/setup-node@v5
-        if: github.ref == 'refs/heads/main' && !contains(inputs.archivebox_version, 'rc')
-        with:
-          node-version: 26
       - name: Publish GitHub release
         if: github.ref == 'refs/heads/main' && !contains(inputs.archivebox_version, 'rc')
         env:
