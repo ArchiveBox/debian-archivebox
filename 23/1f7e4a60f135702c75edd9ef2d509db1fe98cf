@@ -1,0 +1,21 @@
+.github/workflows/build.yml
+  s_1cccbdc93e7585::t_3237e0c3b9b84a 22-25
+.github/workflows/pages.yml
+  s_1cccbdc93e7585::t_085972a50e98fc 21-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "231f7e4a60f135702c75edd9ef2d509db1fe98cf",
+  "prompts": {},
+  "sessions": {
+    "s_1cccbdc93e7585": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c67-b0ab-77c1-addc-8c01d1cdde40",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Nick Sweeting <git@sweeting.me>"
+    }
+  }
+}
