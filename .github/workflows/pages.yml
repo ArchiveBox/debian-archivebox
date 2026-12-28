@@ -11,6 +11,11 @@ permissions:
 concurrency:
   group: debian-pages
   cancel-in-progress: false
+env:
+  # Use a separate key pair to identify AWS activity from this repository.
+  AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID_DEBIAN_ARCHIVEBOX }}
+  AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY_DEBIAN_ARCHIVEBOX }}
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
