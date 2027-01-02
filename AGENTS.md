@@ -1,3 +1,4 @@
+<!-- This guide includes verbatim copies of shared rules from https://github.com/ArchiveBox/monorepo/blob/main/AGENTS.md -->
 # Debian ArchiveBox Agent Guide
 
 This repo builds the `archivebox` Debian package wrapper for Ubuntu/Debian-based systems. Keep this repo on `main`.
